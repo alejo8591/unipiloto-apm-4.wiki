@@ -34,7 +34,7 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Eloquent JavaScript 2nd edition - Marijn Haverbeke](http://bit.ly/1rvIq13)
 * [JavaScript Bible](http://bit.ly/1PKP8A2)
 * [The JavaScript Tutorial](http://bit.ly/1IK1UwH)
-* [Basic JavaScript for the impatient programmer](http://www.2ality.com/2013/06/basic-javascript.html) **¡Nuevo!**
+* [Basic JavaScript for the impatient programmer](http://www.2ality.com/2013/06/basic-javascript.html)
 * [Exploring ES6](http://exploringjs.com/es6/)
 * [JavaScript Essentials](http://www.techotopia.com/index.php/JavaScript_Essentials)
 * [JavaScript For Cats](http://jsforcats.com/)
