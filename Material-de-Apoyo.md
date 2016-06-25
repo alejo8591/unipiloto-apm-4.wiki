@@ -19,6 +19,7 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Git Reference](http://www.gitref.org)
 
 ### HTML5
+* [introducción a HTML y xHTML](http://librosweb.es/libro/xhtml/) **¡Nuevo!**
 * [DIVE INTO HTML5](http://bit.ly/1FSvoEM)
 * [A beginner's guide to HTML&CSS](http://learn.shayhowe.com/html-css/)
 * [A free guide to learn HTML and CSS](http://marksheet.io/)
