@@ -19,7 +19,7 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Git Reference](http://www.gitref.org)
 
 ### HTML5
-* [introducción a HTML y xHTML](http://librosweb.es/libro/xhtml/) **¡Nuevo!**
+* [introducción a HTML y xHTML](http://bit.ly/29dPYXJ) **¡Nuevo!**
 * [DIVE INTO HTML5](http://bit.ly/1FSvoEM)
 * [A beginner's guide to HTML&CSS](http://learn.shayhowe.com/html-css/)
 * [A free guide to learn HTML and CSS](http://marksheet.io/)
@@ -94,7 +94,7 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Node.JS y NPM por Genbetadev.com](http://ow.ly/MqRqC)
 * [Introducción a la programación asíncrona con Node.JS por Genbetadev.com](http://ow.ly/MqRkq)
 * [¿Node.js y JavaScript para hacer juegos?](http://ow.ly/MqRzz)
-* [JavaScript and Node FUNdamentals](https://leanpub.com/jsfun/read)
+* [JavaScript and Node Fundamentals](https://leanpub.com/jsfun/read)
 * [Mixu's Node Book](http://book.mixu.net/node/)
 
 ##### Videos o Canales de Videos
