@@ -1,4 +1,4 @@
-# Material de Apoyo y Complemento para Diplomado-APM4
+# Material de Apoyo y Complemento para Diplomado APM-4
 
 En este espacio se colocará información, artículos, cursos, e-books y material que pueda servir de apoyo y complemento para el Diplomado de Desarrollo de Aplicaciones Móviles 3 algunos en español (los básicos para aprender) y el resto en inglés:
 
