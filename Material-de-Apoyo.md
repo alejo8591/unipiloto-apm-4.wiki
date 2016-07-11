@@ -19,7 +19,7 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Git Reference](http://www.gitref.org)
 
 ### HTML5
-* [introducción a HTML y xHTML](http://bit.ly/29dPYXJ) **¡Nuevo!**
+* [introducción a HTML y xHTML](http://bit.ly/29dPYXJ)
 * [DIVE INTO HTML5](http://bit.ly/1FSvoEM)
 * [A beginner's guide to HTML&CSS](http://learn.shayhowe.com/html-css/)
 * [A free guide to learn HTML and CSS](http://marksheet.io/)
@@ -139,4 +139,8 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 
 ### Firefox OS
 * [Quick Guide For Firefox OS App Development: Creating HTML5 based apps for Firefox OS](https://leanpub.com/quickguidefirefoxosdevelopment)
+
+### Templates para RWD, Diseño Móvil para Apps **¡Nuevo!** 
+* [INTERFACE SKETCH](http://www.interfacesketch.com/) **¡Nuevo!** 
+* [Home Improving the User Experience](https://www.usability.gov/) **¡Nuevo!** 
 
