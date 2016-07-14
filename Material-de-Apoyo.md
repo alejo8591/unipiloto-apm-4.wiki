@@ -143,4 +143,5 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 ### Templates para RWD, Diseño Móvil para Apps **¡Nuevo!** 
 * [INTERFACE SKETCH](http://www.interfacesketch.com/) **¡Nuevo!** 
 * [Home Improving the User Experience](https://www.usability.gov/) **¡Nuevo!** 
+* [Materialize: Aprende sobre Material Design y nuestro Equipo De Desarrollo](http://materializecss.com/about.html) **¡Nuevo!** 
 
