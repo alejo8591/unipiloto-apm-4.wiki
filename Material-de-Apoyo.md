@@ -136,6 +136,7 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Code a personal splash page in 1 hour: A Hands-on Intro to HTML & CSS](http://www.thefirehoseproject.com/lessons/splash-page)
 * [Learn HTML5 Programming From Scratch](https://www.udemy.com/learn-html5-programming-from-scratch/)
 * [The Odin Project - Learn Web Development for Free](http://www.theodinproject.com/)
+* [Get started with Ionic apps in Visual Studio](https://taco.visualstudio.com/en-us/docs/tutorial-ionic/) ** *Nuevo* **
 
 ### Firefox OS
 * [Quick Guide For Firefox OS App Development: Creating HTML5 based apps for Firefox OS](https://leanpub.com/quickguidefirefoxosdevelopment)
