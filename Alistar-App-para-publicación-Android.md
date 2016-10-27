@@ -21,7 +21,7 @@ Para firmar el APK sin firmar, ejecutar la herramienta `jarsigner` que también 
 
 ##### `$ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-release-key.keystore HelloWorld-release-unsigned.apk alias_name`
 
-Este comando firma el AOK. Por último, tenemos que comprimir para optimizar el APK al momento de publicar. Se hace con la herramienta `zipalign` que se puede encontrar en `/path/to/Android/sdk/build-tools/VERSION/zipalign`.
+Este comando firma el APK. Por último, tenemos que comprimir para optimizar el APK al momento de publicar. Se hace con la herramienta `zipalign` que se puede encontrar en `/path/to/Android/sdk/build-tools/VERSION/zipalign`.
 
 ##### `$ zipalign -v 4 HelloWorld-release-unsigned.apk HelloWorld.apk`
 
